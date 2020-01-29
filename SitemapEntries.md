@@ -1,4 +1,4 @@
-`SitemapEntries` is a value object that holds `SitemapEntry` in an array
+`SitemapEntries` is a value object that stores `SitemapEntry` in an array.
 
 ## Methods
 ### fromArray
